@@ -1,0 +1,72 @@
+@import '../styles/variables.css';
+
+.header{
+    background-color: var(--secondary-color-80) ;
+    padding: 21px 77px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    backdrop-filter: blur(20px);
+    font-family: Roboto;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    max-width: 1200;
+    gap: 4rem;
+}
+
+.logoContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 2.25rem;
+    color: var(--font-color-logo);
+}
+
+.logo{
+    width: 4rem;
+    height: 4rem;
+
+}
+
+.placeholder{
+    width: 30rem;
+    height: 3rem;
+    border-radius: 10px;
+    border-style: none;
+}
+
+.btnContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.createBtn{
+    background-color: var(--accent-color);
+    border-radius: 14px;
+    padding: 11px 19px;
+    border-style: none;
+    cursor: pointer;
+
+}
+
+.createBtn:hover{
+    background-color: var(--accent-color-hover);
+}
+
+.btnImg{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+

@@ -1,0 +1,9 @@
+:root{
+    --primary-color: rgba(76, 159, 112, 1);
+    --secondary-color-80: rgba(255, 247, 240, 0.8);
+    --secondary-color-20: rgba(255, 247, 240, 0.2);
+    --secondary-color-100: rgba(255 , 247, 240, 1);
+    --accent-color: rgba(255, 188, 170, 0.6);
+    --accent-color-hover: rgba(255, 188, 170, 0.8);
+    --font-color-logo: rgba(0, 0, 0, 0.6)
+}
